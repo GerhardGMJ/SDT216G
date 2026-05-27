@@ -1,0 +1,10 @@
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App2\User Interface Design\bin\Debug\User Interface Design.exe.config
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App2\User Interface Design\bin\Debug\User Interface Design.exe
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App2\User Interface Design\bin\Debug\User Interface Design.pdb
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App2\User Interface Design\obj\Debug\User Interface Design.csproj.AssemblyReference.cache
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App2\User Interface Design\obj\Debug\User_Interface_Design.Form1.resources
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App2\User Interface Design\obj\Debug\User_Interface_Design.Properties.Resources.resources
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App2\User Interface Design\obj\Debug\User Interface Design.csproj.GenerateResource.cache
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App2\User Interface Design\obj\Debug\User Interface Design.csproj.CoreCompileInputs.cache
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App2\User Interface Design\obj\Debug\User Interface Design.exe
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App2\User Interface Design\obj\Debug\User Interface Design.pdb

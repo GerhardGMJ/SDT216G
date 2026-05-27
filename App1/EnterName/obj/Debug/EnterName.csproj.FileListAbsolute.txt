@@ -1,0 +1,10 @@
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App1\EnterName\bin\Debug\EnterName.exe.config
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App1\EnterName\bin\Debug\EnterName.exe
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App1\EnterName\bin\Debug\EnterName.pdb
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App1\EnterName\obj\Debug\EnterName.csproj.AssemblyReference.cache
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App1\EnterName\obj\Debug\EnterName.Form1.resources
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App1\EnterName\obj\Debug\EnterName.Properties.Resources.resources
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App1\EnterName\obj\Debug\EnterName.csproj.GenerateResource.cache
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App1\EnterName\obj\Debug\EnterName.csproj.CoreCompileInputs.cache
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App1\EnterName\obj\Debug\EnterName.exe
+D:\CTU SE YEAR2\Tests\SDT\Write\Windows Forms App\App1\EnterName\obj\Debug\EnterName.pdb

@@ -1,0 +1,14 @@
+D:\CTU SE YEAR2\Tests\SDT\Write\ConsoleApp\bin\Debug\net10.0\ConsoleApp.exe
+D:\CTU SE YEAR2\Tests\SDT\Write\ConsoleApp\bin\Debug\net10.0\ConsoleApp.deps.json
+D:\CTU SE YEAR2\Tests\SDT\Write\ConsoleApp\bin\Debug\net10.0\ConsoleApp.runtimeconfig.json
+D:\CTU SE YEAR2\Tests\SDT\Write\ConsoleApp\bin\Debug\net10.0\ConsoleApp.dll
+D:\CTU SE YEAR2\Tests\SDT\Write\ConsoleApp\bin\Debug\net10.0\ConsoleApp.pdb
+D:\CTU SE YEAR2\Tests\SDT\Write\ConsoleApp\obj\Debug\net10.0\ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\CTU SE YEAR2\Tests\SDT\Write\ConsoleApp\obj\Debug\net10.0\ConsoleApp.AssemblyInfoInputs.cache
+D:\CTU SE YEAR2\Tests\SDT\Write\ConsoleApp\obj\Debug\net10.0\ConsoleApp.AssemblyInfo.cs
+D:\CTU SE YEAR2\Tests\SDT\Write\ConsoleApp\obj\Debug\net10.0\ConsoleApp.csproj.CoreCompileInputs.cache
+D:\CTU SE YEAR2\Tests\SDT\Write\ConsoleApp\obj\Debug\net10.0\ConsoleApp.dll
+D:\CTU SE YEAR2\Tests\SDT\Write\ConsoleApp\obj\Debug\net10.0\refint\ConsoleApp.dll
+D:\CTU SE YEAR2\Tests\SDT\Write\ConsoleApp\obj\Debug\net10.0\ConsoleApp.pdb
+D:\CTU SE YEAR2\Tests\SDT\Write\ConsoleApp\obj\Debug\net10.0\ConsoleApp.genruntimeconfig.cache
+D:\CTU SE YEAR2\Tests\SDT\Write\ConsoleApp\obj\Debug\net10.0\ref\ConsoleApp.dll
